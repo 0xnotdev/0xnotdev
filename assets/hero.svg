@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+<title id="title">The machine has inherited the building</title>
+<desc id="desc">An engraved architectural elevation inhabited by an abstract server-rack custodian.</desc>
+<defs>
+  <pattern id="paper" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 8.5H9M8.5 0V9" stroke="#262923" stroke-width=".45" opacity=".45"/></pattern>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><path d="M0 0V7" stroke="#a7967d" stroke-width="1" opacity=".28"/></pattern>
+  <filter id="rough"><feTurbulence baseFrequency=".8" numOctaves="2" seed="17" result="n"/><feComposite in="SourceGraphic" in2="n" operator="arithmetic" k1=".92" k2=".08" k3=".06"/></filter>
+</defs>
+<rect width="1200" height="470" rx="6" fill="#111410"/>
+<rect width="1200" height="470" fill="url(#paper)"/>
+<g fill="none" stroke="#6f7567" stroke-width="1.2" opacity=".78">
+  <path d="M27 25H1173V445H27Z"/><path d="M39 37H1161V433H39Z" stroke-dasharray="2 7"/>
+  <path d="M760 391V171h70v220M848 391V138h76v253M942 391V188h64v203M1024 391V112h95v279"/>
+  <path d="M744 391H1140M766 171l29-45 29 45M855 138l31-58 31 58M1031 112l40-70 40 70"/>
+  <path d="M779 391V236q16-29 32 0v155M868 391V216q19-36 38 0v175M1048 391V205q23-43 46 0v186"/>
+  <path d="M744 391h396M727 406h430M711 417h462"/>
+</g>
+<g opacity=".58"><path d="M744 391V171h70v220h34V138h76v253h18V188h64v203h18V112h95v279Z" fill="url(#hatch)"/></g>
+<!-- CUSTODIAN A-17: the recurring building-machine -->
+<g transform="translate(963 214)" filter="url(#rough)">
+  <path d="M0 105l-33 35m91-35 34 35M5 11l-13-30m59 30 14-30" stroke="#d0b58b" stroke-width="3" fill="none"/>
+  <rect x="-5" y="8" width="61" height="103" rx="3" fill="#282b25" stroke="#d0b58b" stroke-width="2"/>
+  <path d="M4 27h43M4 46h43M4 65h43M4 84h43" stroke="#7f8b7a"/>
+  <circle cx="11" cy="18" r="4" fill="#d58b5d"/><circle cx="40" cy="18" r="4" fill="#d58b5d"/>
+  <path d="M7 98c10 7 27 7 38 0M-33 140l-12 15m137-15 12 15" stroke="#d0b58b" stroke-width="2" fill="none"/>
+  <circle cx="-33" cy="140" r="4" fill="#111410" stroke="#d0b58b"/><circle cx="92" cy="140" r="4" fill="#111410" stroke="#d0b58b"/>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+  <text x="70" y="86" fill="#aa9b83" font-size="12" letter-spacing="3">0XNOTDEV / AUTONOMOUS SYSTEMS DIVISION</text>
+  <text x="67" y="180" fill="#eee2cc" font-family="Georgia,serif" font-size="58" letter-spacing="-1">THE MACHINE HAS</text>
+  <text x="67" y="243" fill="#eee2cc" font-family="Georgia,serif" font-size="58" letter-spacing="-1">INHERITED THE BUILDING.</text>
+  <path d="M70 274H649" stroke="#be845e" stroke-width="3"/><path d="M663 274h38" stroke="#be845e" stroke-dasharray="3 5"/>
+  <text x="70" y="311" fill="#bdad94" font-size="15" letter-spacing="1">AI AGENTS / RELIABILITY / SECURITY / OWNER-CONTROLLED INFRASTRUCTURE</text>
+  <text x="70" y="351" fill="#7f8879" font-size="12">software assembled between autonomous machines, hostile inputs,</text>
+  <text x="70" y="371" fill="#7f8879" font-size="12">and systems that must remain legible when they fail.</text>
+  <text x="727" y="63" fill="#8d806e" font-size="9" letter-spacing="2">ELEVATION 00 / EAST ARCHIVE</text>
+  <text x="930" y="371" fill="#d0b58b" font-size="9" transform="rotate(-5 930 371)">custodian A—17 still awake?</text>
+  <path d="M938 360q-34-29-6-58" fill="none" stroke="#d0b58b"/><path d="M926 308l7-7 2 10" fill="none" stroke="#d0b58b"/>
+  <text x="70" y="419" fill="#6f7567" font-size="10">INV. 0xND—2087</text>
+  <text x="1130" y="419" fill="#6f7567" font-size="10" text-anchor="end">43.771°N / SIGNAL UNVERIFIED</text>
+</g>
+</svg>

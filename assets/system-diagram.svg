@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 315" role="img" aria-labelledby="title desc">
+<title id="title">Operational map of selected systems</title>
+<desc id="desc">A schematic connecting KIN, Breach, Dockside, TraceOps, and the evaluation engine.</desc>
+<rect width="1200" height="315" rx="5" fill="#151713"/>
+<path d="M25 25H1175V290H25Z" fill="none" stroke="#58574e"/><path d="M40 40H1160V275H40Z" fill="none" stroke="#343831" stroke-dasharray="3 7"/>
+<g fill="none" stroke="#756f62" stroke-width="1.3">
+  <path d="M209 153H370M536 153H687M848 153h150"/><path d="M451 107V72h337v35M451 198v39h337v-39"/>
+  <path d="M202 148l9 5-9 5M530 148l9 5-9 5M842 148l9 5-9 5" fill="#756f62"/>
+  <circle cx="124" cy="153" r="58"/><circle cx="451" cy="153" r="58"/><circle cx="768" cy="153" r="58"/><circle cx="1079" cy="153" r="58"/>
+  <path d="M90 153h68M124 119v68M415 153h72M732 153h72M1043 153h72" opacity=".38"/>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" text-anchor="middle">
+  <text x="124" y="149" fill="#e0d3bd" font-size="15">KIN</text><text x="124" y="168" fill="#918878" font-size="9">TRUST / A2A</text>
+  <text x="451" y="149" fill="#e0d3bd" font-size="15">BREACH</text><text x="451" y="168" fill="#918878" font-size="9">HOSTILE INPUT</text>
+  <text x="768" y="149" fill="#e0d3bd" font-size="15">TRACEOPS</text><text x="768" y="168" fill="#918878" font-size="9">FAILURE → TEST</text>
+  <text x="1079" y="149" fill="#e0d3bd" font-size="15">EVAL</text><text x="1079" y="168" fill="#918878" font-size="9">100 LOOPS</text>
+  <text x="620" y="64" fill="#bd805c" font-size="10">DOCKSIDE / OPERATOR EVIDENCE</text>
+  <text x="620" y="256" fill="#bd805c" font-size="10">MEGA—AI / MULTI-AGENT ORCHESTRATION</text>
+</g>
+<g font-family="ui-monospace,monospace" fill="#777469" font-size="9">
+  <text x="49" y="58">SYSTEM PLAN / LIVE REPOSITORY INDEX</text><text x="1148" y="58" text-anchor="end">NOT TO SCALE</text>
+  <text x="49" y="270">BOUNDARIES: LOCAL FIRST · OBSERVABLE · TESTABLE · EXPLICIT AUTHORITY</text>
+</g>
+</svg>

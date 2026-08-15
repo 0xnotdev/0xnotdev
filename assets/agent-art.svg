@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Custodian A-17 and its minor agents</title>
+<desc id="desc">An abstract mechanical resident made from a server rack, a cathedral arch, cameras, cables, and tiny agent workers.</desc>
+<defs>
+  <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V8" stroke="#a18c70" stroke-width="1" opacity=".25"/></pattern>
+</defs>
+<rect width="1200" height="420" rx="5" fill="#ebe2d1"/>
+<path d="M22 22H1178V398H22Z" fill="none" stroke="#413d36"/><path d="M36 35H1164V385H36Z" fill="none" stroke="#9c8f7a" stroke-dasharray="2 8"/>
+<g transform="translate(92 55)" stroke="#292b28" fill="none">
+  <path d="M205 273l-95 54m275-54 105 54M212 95L155 27m222 68 62-69" stroke-width="5"/>
+  <path d="M169 104Q296-42 421 104" stroke-width="3"/>
+  <rect x="195" y="92" width="202" height="190" rx="4" fill="url(#lines)" stroke-width="3"/>
+  <path d="M215 124h162M215 159h162M215 194h162M215 229h162M248 93v189M344 93v189"/>
+  <circle cx="239" cy="111" r="8" fill="#bd744f"/><circle cx="353" cy="111" r="8" fill="#bd744f"/>
+  <path d="M237 250q59 34 119 0" stroke-width="3"/>
+  <path d="M110 327l-26 28m406-28 31 28M155 27l-30-12m314 11 31-13" stroke-width="3"/>
+  <circle cx="110" cy="327" r="10" fill="#ebe2d1" stroke-width="3"/><circle cx="490" cy="327" r="10" fill="#ebe2d1" stroke-width="3"/>
+  <path d="M397 138c51 5 85 26 111 68s68 50 102 42" stroke-dasharray="5 6"/>
+  <path d="M195 140c-52 15-73 50-101 81s-55 32-82 18" stroke-dasharray="5 6"/>
+</g>
+<!-- minor agents -->
+<g fill="#292b28" stroke="#292b28" font-family="ui-monospace,monospace" font-size="9">
+  <g transform="translate(735 93)"><circle r="8" fill="#bd744f"/><path d="M0 8v27m0-12-13 9m13-9 14 8m-14 4-9 17m9-17 10 17" fill="none"/><text x="21" y="5">μ—03 / observes</text></g>
+  <g transform="translate(855 176)"><rect x="-8" y="-8" width="16" height="16" fill="#778072"/><path d="M0 8v27m0-12-13 9m13-9 14 8m-14 4-9 17m9-17 10 17" fill="none"/><text x="22" y="5">μ—08 / retrieves</text></g>
+  <g transform="translate(764 278)"><circle r="8" fill="#bd744f"/><path d="M0 8v27m0-12-13 9m13-9 14 8m-14 4-9 17m9-17 10 17" fill="none"/><text x="21" y="5">μ—13 / disputes</text></g>
+  <g transform="translate(1001 247)"><rect x="-8" y="-8" width="16" height="16" fill="#778072"/><path d="M0 8v27m0-12-13 9m13-9 14 8m-14 4-9 17m9-17 10 17" fill="none"/><text x="22" y="5">μ—21 / records</text></g>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" fill="#373833">
+  <text x="720" y="54" font-size="12" letter-spacing="2">FIELD NOTE / THE RESIDENT</text>
+  <text x="720" y="347" font-size="11">CUSTODIAN A—17</text><text x="720" y="367" font-size="10" fill="#766c5e">server-rack torso · architectural limbs · no mascot duties</text>
+  <text x="1118" y="64" text-anchor="end" font-size="9">FIG. 04—B</text>
+</g>
+<path d="M1110 92q-82 11-94 79" fill="none" stroke="#a45e44" stroke-width="2"/><path d="M1013 166l2 9 8-6" fill="none" stroke="#a45e44" stroke-width="2"/>
+<text x="1113" y="87" text-anchor="end" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#a45e44">they keep renaming the rooms</text>
+</svg>

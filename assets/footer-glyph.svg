@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" role="img" aria-label="End of archive marker">
+<rect width="1200" height="110" fill="#121410" rx="4"/>
+<path d="M30 55H518m164 0h488" stroke="#625f55" stroke-dasharray="2 7"/>
+<g transform="translate(600 55)" fill="none" stroke="#c08059"><circle r="25"/><path d="M-36 0h72M0-36v72M-16-16l32 32M16-16l-32 32"/><circle r="5" fill="#c08059"/></g>
+<text x="45" y="84" fill="#7c776b" font-family="ui-monospace,monospace" font-size="9">END OF ACCESSIBLE RECORD</text>
+<text x="1155" y="84" text-anchor="end" fill="#7c776b" font-family="ui-monospace,monospace" font-size="9">0xNOTDEV / THE BUILDING REMAINS OCCUPIED</text>
+</svg>
