@@ -1,0 +1,38 @@
+name: Refresh factual system state
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-state-refresh
+  cancel-in-progress: true
+
+jobs:
+  render-if-sources-changed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Render public repository snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python profile-art/current-state/generate.py
+      - name: Commit only a meaningful changed snapshot
+        shell: bash
+        run: |
+          if git diff --quiet -- assets/current-state.svg; then
+            echo "Source repository state is unchanged; no commit created."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/current-state.svg
+          git commit -m "chore(profile): refresh factual system state"
+          git push
