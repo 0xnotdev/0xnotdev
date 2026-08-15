@@ -1,0 +1,22 @@
+{
+  "defaults": {
+    "base_activity_probability": 0.43,
+    "burst_probability": 0.12,
+    "max_intensity": 4,
+    "silence_windows": 3,
+    "noise": 0.15
+  },
+  "years": {
+    "2025": {
+      "seed": 2025,
+      "pattern": "cathedral",
+      "base_activity_probability": 0.46
+    },
+    "2026": {
+      "seed": 404,
+      "pattern": "agent_swarm",
+      "base_activity_probability": 0.48,
+      "burst_probability": 0.14
+    }
+  }
+}
